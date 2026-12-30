@@ -1,0 +1,9 @@
+{"problem": 790, "box": [-20, 20], "max_size_g_le_6": 25,
+ "sum_free_7_subsets_in_box": 38624,
+ "dpll_nodes_target_26": 1760027,
+ "controls": {"box_17_17_target_26": "UNSAT, 68253 nodes",
+              "box_19_19_target_26": "UNSAT, 634815 nodes",
+              "milp_optimum_boxes": {"[-16,18]": 25, "[-18,18]": 25, "[-19,19]": 25}},
+ "witness_25": [-15,-14,-13,-12,-9,-8,-7,-6,-5,-4,-3,-2,-1,1,2,3,4,5,6,7,8,9,10,11,17],
+ "best_26_heuristic_sum_free_7_count": 3,
+ "l_26": "open (6 or 7)", "prize": "none"}
